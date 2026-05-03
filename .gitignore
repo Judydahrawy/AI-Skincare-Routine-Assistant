@@ -1,0 +1,62 @@
+# ==========================================
+# Secrets & Environment
+# ==========================================
+.env
+.env.*
+**/.streamlit/secrets.toml
+.streamlit/secrets.toml
+kaggle.json
+
+# ==========================================
+# Large Binaries, Archives & Model Weights
+# ==========================================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.pkl
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# ==========================================
+# Raw Image & Product Datasets (local only)
+# ==========================================
+archive (1)/
+dataset with acne,darkspots/
+testing new model/
+Korean/
+Skinproducts/
+Skinsafe/
+Skinsort/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+
+# ==========================================
+# Local Working Directories (kept safe on disk,
+# clean portfolio versions are tracked in
+# app/, notebooks/, data/, and experiments/)
+# ==========================================
+ModelReadyProject/
+Project/
+/app.py
+/Test.ipynb
+
+# ==========================================
+# Python & Jupyter Caches
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
